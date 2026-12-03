@@ -10,4 +10,4 @@ target = int(input("Enter number to search: "))
 if target in numbers:
     print("Element found")
 else:
-    print("Element not found")
+    print("Element not found")  
